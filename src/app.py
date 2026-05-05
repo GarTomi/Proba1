@@ -47,6 +47,11 @@ def root():
     return RedirectResponse(url="/static/index.html")
 
 
+@app.get("/hello")
+def get_hello():
+    return {"message": "Hello world"}
+
+
 @app.get("/activities")
 def get_activities():
     return activities
